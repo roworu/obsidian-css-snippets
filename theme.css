@@ -8,6 +8,9 @@ body {
 	--toggle-radius: 0px;
 	--toggle-thumb-radius: 0px;
 	--slider-thumb-radius: 0px;
+	--folder-icon-closed: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyLjggMTNDMTMuMTE4MyAxMyAxMy40MjM1IDEyLjg3NjEgMTMuNjQ4NiAxMi42NTU0QzEzLjg3MzUgMTIuNDM0OSAxNCAxMi4xMzU2IDE0IDExLjgyMzZWNS45NDExOEMxNCA1LjYyOTE2IDEzLjg3MzUgNS4zMjk5MiAxMy42NDg2IDUuMTA5MjlDMTMuNDIzNSA0Ljg4ODY2IDEzLjExODMgNC43NjQ3MSAxMi44IDQuNzY0NzFIOC4wNkM3Ljg1OTMgNC43NjY2NCA3LjY2MTMzIDQuNzE5MTkgNy40ODQxOCA0LjYyNjdDNy4zMDcwMyA0LjUzNDIxIDcuMTU2MzcgNC4zOTk2NCA3LjA0NiA0LjIzNTNMNi41NiAzLjUyOTQxQzYuNDUwNzMgMy4zNjY3NSA2LjMwMTk5IDMuMjMzMjIgNi4xMjcxIDMuMTQwODJDNS45NTIyMSAzLjA0ODQyIDUuNzU2NjYgMy4wMDAwNCA1LjU1OCAzSDMuMkMyLjg4MTc0IDMgMi41NzY1MSAzLjEyMzk1IDIuMzUxNDggMy4zNDQ1OEMyLjEyNjQzIDMuNTY1MjEgMiAzLjg2NDQ1IDIgNC4xNzY0N1YxMS44MjM2QzIgMTIuMTM1NiAyLjEyNjQzIDEyLjQzNDkgMi4zNTE0OCAxMi42NTU0QzIuNTc2NTEgMTIuODc2MSAyLjg4MTc0IDEzIDMuMiAxM0gxMi44WiIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K");
+	--folder-icon-opened: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQuNDI3ODIgNy4yNDg3QzQuNDM0OTUgNi45NzE5NCA0LjY1MDA5IDYuNzUgNC45MTQ0MSA2Ljc1SDEzLjUyOTNDMTMuNzkzNSA2Ljc1IDE0LjAwNyA2Ljk3MTk0IDEzLjk5OTggNy4yNDg3QzEzLjk2MjggOC42ODg1IDEzLjc1MzMgMTIuNzUgMTIuNTcyMSAxMi43NUgzLjM3NUM0LjU1NjMxIDEyLjc1IDQuMzkwNyA4LjY4ODUgNC40Mjc4MiA3LjI0ODdaIiBmaWxsPSJibGFjayIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTUuMTk1OTggMTIuNjI1SDMuNjY1MTVDMy40MjYxOCAxMi42MjUgMy4yMjI4OSAxMi40NDUzIDMuMTg2MjYgMTIuMjAxN0wxLjk0MzMzIDMuOTM2MDJDMS44OTc3NiAzLjYzMjk1IDIuMTI0OTYgMy4zNTkzOCAyLjQyMjIzIDMuMzU5MzhINS43ODU4NUM2LjExMjQxIDMuMzU5MzggNi40MTcwMiAzLjUyOTAzIDYuNTk2MTggMy44MTA3MUw2Ljk0NTE3IDQuMzU5MzhIOS45MjgxMUMxMC40MDA3IDQuMzU5MzggMTAuODA0NCA0LjcxMTAyIDEwLjg4MzYgNS4xOTE3TDExLjEyNTEgNi42NTYyNCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K");
+	--note-icon: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTMgNUgxMSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8cGF0aCBkPSJNMyA4SDEzIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxwYXRoIGQ9Ik0zIDExSDkiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==");
 }
 
 .workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
@@ -32,3 +35,81 @@ svg * {
 .menu-separator {
 	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
 }
+
+.theme-dark {
+  --background-primary: #0d1016;
+  --background-primary-alt: #1f2127;
+  --background-secondary: #1f2127;
+  --color-base-30:  #0d1016;
+  --tab-background-active: #1f2127;
+}
+
+
+.nav-folder-title {
+	display: flex;
+	align-items: center;
+}
+
+.nav-folder-title .right-triangle,
+.nav-folder-title .tree-item-icon {
+	display: none;
+}
+
+.nav-file-title {
+	display: flex;
+	align-items: center;
+}
+
+.nav-file-title .tree-item-icon {
+	display: none;
+}
+
+.nav-folder-title::before {
+	content: "";
+	width: 16px;
+	height: 16px;
+	margin-right: 10px;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	background-color: transparent;
+	background-image: var(--folder-icon-closed);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: 16px 16px;
+}
+
+.nav-folder:not(.is-collapsed) > .nav-folder-title::before {
+	background-image: var(--folder-icon-opened);
+}
+
+.theme-dark .nav-folder-title::before {
+	filter: invert(1);
+}
+
+.nav-file-title::before {
+	content: "";
+	width: 16px;
+	height: 16px;
+	margin-right: 10px;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	background-color: transparent;
+	background-image: var(--note-icon);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: 16px 16px;
+	opacity: 0.5;
+}
+
+.theme-dark .nav-file-title::before {
+	filter: invert(1);
+}
+
+/* TODO: also update white theme in future
+
+/* .theme-light {
+  --background-primary: #ECE4FF;
+  --background-secondary: #D9C9FF;
+  } */
