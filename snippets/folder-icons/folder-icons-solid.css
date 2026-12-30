@@ -1,0 +1,36 @@
+body {
+	--folder-icon-closed: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNiAyMGgxMmE0IDQgMCAwIDAgNC00di01YTQgNCAwIDAgMC00LTRoLTQuM2EzIDMgMCAwIDEtMi4zLTEuMWwtLjgtMUEzIDMgMCAwIDAgOC4zIDRINmE0IDQgMCAwIDAtNCA0djhhNCA0IDAgMCAwIDQgNFoiIGZpbGw9ImJsYWNrIiBmaWxsLW9wYWNpdHk9IjAuNzUiLz48L3N2Zz4K");
+	--folder-icon-opened: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMiAxNlY4YTQgNCAwIDAgMSA0LTRoMi4zYTMgMyAwIDAgMSAyLjMgMS4xbC44IDFBMyAzIDAgMCAwIDEzLjcgN0gxNmE0IDQgMCAwIDEgNCA0djVhNCA0IDAgMCAxLTQgNEg2YTQgNCAwIDAgMS00LTRaIiBmaWxsPSJibGFjayIgZmlsbC1vcGFjaXR5PSIwLjM1Ii8+PHBhdGggZD0iTTkuNCAxMWgxMGEyLjUgMi41IDAgMCAxIDIuNCAzLjJsLS45IDMuMkEzLjYgMy42IDAgMCAxIDE3LjQgMjBINi40YTIuNSAyLjUgMCAwIDEtMi40LTMuMmwxLjUtMy42QTQgNCAwIDAgMSA5LjQgMTFaIiBmaWxsPSJibGFjayIgZmlsbC1vcGFjaXR5PSIwLjc1Ii8+PC9zdmc+Cg==");
+}
+
+.nav-folder-title {
+	align-items: center;
+}
+
+.nav-folder-title .tree-item-icon {
+	display: none;
+}
+
+.nav-folder-title::before {
+	content: "";
+	width: 16px;
+	height: 16px;
+	margin-right: 4px;
+	background-image: var(--folder-icon-closed);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: 16px 16px;
+}
+
+/* Centers the icon on the indentation guide. Not done with row padding, because Obsidian caches it. */
+.nav-files-container .nav-folder-title::before {
+	margin-inline-start: calc(-1 * var(--size-4-5));
+}
+
+.nav-folder:not(.is-collapsed) > .nav-folder-title::before {
+	background-image: var(--folder-icon-opened);
+}
+
+.theme-dark .nav-folder-title::before {
+	filter: invert(1);
+}

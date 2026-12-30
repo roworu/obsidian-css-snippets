@@ -1,0 +1,12 @@
+body {
+	--checklist-done-color: var(--text-faint);
+}
+
+.task-list-item-checkbox:checked {
+	opacity: 0.5;
+}
+
+/* Keeps open tasks readable when they sit under a done one. */
+.task-list-item:not([data-task="x"], [data-task="X"]) {
+	color: var(--text-normal);
+}
